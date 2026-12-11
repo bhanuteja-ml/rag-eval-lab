@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-eval-lab"
+version = "0.1.0"
+description = "RAG retrieval evaluation lab: held-out Recall@k/MRR comparison of TF-IDF vs LSA embeddings, with miss analysis"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+]
+
+[tool.setuptools]
+packages = ["rag_eval_lab"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
