@@ -1,0 +1,30 @@
+{"question_id": "q01", "question": "Does an MRI need pre-approval before it can be scheduled?", "gold_doc_ids": ["prior-auth-mri"]}
+{"question_id": "q02", "question": "How many physical therapy visits are covered per year, and when does authorization kick in?", "gold_doc_ids": ["prior-auth-pt"]}
+{"question_id": "q03", "question": "What is the deadline for a provider to submit a claim after the date of service?", "gold_doc_ids": ["claims-timely-filing"]}
+{"question_id": "q04", "question": "My claim was denied. How do I challenge the decision and how long do I have?", "gold_doc_ids": ["claims-appeals"]}
+{"question_id": "q05", "question": "Can I look up a coworker's patient record if I am just curious?", "gold_doc_ids": ["hipaa-minimum-necessary"]}
+{"question_id": "q06", "question": "How quickly must people be told when their health information is exposed in a data leak?", "gold_doc_ids": ["hipaa-breach-notification"]}
+{"question_id": "q07", "question": "Are video doctor visits covered, and do they cost the same as in-person visits?", "gold_doc_ids": ["telehealth-coverage"]}
+{"question_id": "q08", "question": "Why does my prescription cost more than a generic, and what are the drug tiers?", "gold_doc_ids": ["prescription-formulary-tiers"]}
+{"question_id": "q09", "question": "How do I get approval for a specialty medication for multiple sclerosis?", "gold_doc_ids": ["specialty-drug-auth"]}
+{"question_id": "q10", "question": "Which cancer screenings are covered for free, and at what ages?", "gold_doc_ids": ["preventive-care-screenings"]}
+{"question_id": "q11", "question": "If I go to an out-of-network emergency room, will it be covered at in-network rates?", "gold_doc_ids": ["emergency-care-coverage"]}
+{"question_id": "q12", "question": "How much will I be reimbursed if I see a doctor outside the network?", "gold_doc_ids": ["out-of-network-reimbursement"]}
+{"question_id": "q13", "question": "Is a wheelchair covered, and when is rental preferred over purchase?", "gold_doc_ids": ["durable-medical-equipment"]}
+{"question_id": "q14", "question": "Do I need a referral to see a therapist, and are mental health benefits equal to medical benefits?", "gold_doc_ids": ["behavioral-health-parity"]}
+{"question_id": "q15", "question": "How long is my newborn covered under my plan after birth?", "gold_doc_ids": ["maternity-coverage"]}
+{"question_id": "q16", "question": "Do genetic tests need precertification before the lab runs them?", "gold_doc_ids": ["lab-test-coverage"]}
+{"question_id": "q17", "question": "Does a CT scan require authorization, and how long is the approval valid?", "gold_doc_ids": ["imaging-ct-coverage", "prior-auth-mri"]}
+{"question_id": "q18", "question": "What home health services are covered for a homebound patient?", "gold_doc_ids": ["home-health-visits"]}
+{"question_id": "q19", "question": "Who qualifies for hospice care and what does it include?", "gold_doc_ids": ["hospice-benefit"]}
+{"question_id": "q20", "question": "Can I get a flu shot at a pharmacy without a copay?", "gold_doc_ids": ["vaccination-coverage"]}
+{"question_id": "q21", "question": "What counts as a severity 1 incident and who gets paged?", "gold_doc_ids": ["incident-response"]}
+{"question_id": "q22", "question": "How do we undo a bad release if error rates spike after deployment?", "gold_doc_ids": ["deployment-rollback"]}
+{"question_id": "q23", "question": "How long are transaction records and application logs kept?", "gold_doc_ids": ["data-retention"]}
+{"question_id": "q24", "question": "How often are database restores tested, and what is the recovery time objective?", "gold_doc_ids": ["backup-restore"]}
+{"question_id": "q25", "question": "How do we make sure people do not keep access they no longer need?", "gold_doc_ids": ["access-review"]}
+{"question_id": "q26", "question": "What approvals does a normal production change need before it ships?", "gold_doc_ids": ["change-management"]}
+{"question_id": "q27", "question": "What security checks must a new vendor pass before we sign a contract?", "gold_doc_ids": ["vendor-onboarding"]}
+{"question_id": "q28", "question": "Are shared accounts allowed, and what are the password rules?", "gold_doc_ids": ["password-policy"]}
+{"question_id": "q29", "question": "What stops bad data from reaching downstream tables in our pipelines?", "gold_doc_ids": ["data-quality-checks"]}
+{"question_id": "q30", "question": "How do we practice recovering from a regional outage, and how often?", "gold_doc_ids": ["disaster-recovery"]}
